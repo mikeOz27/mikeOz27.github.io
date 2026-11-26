@@ -1,430 +1,347 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="utf-8">
-    <title>MikeFolio</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="Free HTML Templates" name="keywords">
-    <meta content="Free HTML Templates" name="description">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Michael Martínez · FullStack Developer</title>
+    <meta name="description" content="Michael Martínez De La Hoz — Ingeniero de Sistemas y desarrollador FullStack en Santa Marta, Colombia. APIs con Laravel, Node.js y Spring Boot; interfaces con Vue, React y Angular.">
+    <meta name="theme-color" content="#0a0c10">
 
-    <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Michael Martínez · FullStack Developer">
+    <meta property="og:description" content="APIs robustas e interfaces modernas. Laravel · Node.js · Spring Boot · Vue · React · Angular.">
+    <meta property="og:url" content="https://mikeoz27.github.io/">
+    <meta property="og:image" content="https://mikeoz27.github.io/img/profile.jpg">
 
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 
-    <!-- Font Awesome -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
 
-    <!-- Libraries Stylesheet -->
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
 </head>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="51">
-    <!-- Navbar Start -->
-    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-lg-5">
-        <a href="index.html" class="navbar-brand ml-lg-3">
-            <h1 class="m-0 display-5"><span class="text-primary">Mike</span>Folio</h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
-            <div class="navbar-nav m-auto py-0">
-                <a href="#home" class="nav-item nav-link active">Home</a>
-                <a href="#about" class="nav-item nav-link">About</a>
-                <a href="#qualification" class="nav-item nav-link">Quality</a>
-                <a href="#skill" class="nav-item nav-link">Skill</a>
-                <a href="#platforms" class="nav-item nav-link">Platforms</a>
-                <a href="mailto:ing.martinez0927@gmail.com" class="nav-item nav-link">Email Me</a>
-            </div>
-            <a href="" class="btn btn-outline-primary d-none d-lg-block">Hire Me</a>
+<body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <!-- Navegación -->
+    <header class="nav" id="nav">
+        <div class="container nav__inner">
+            <a href="#inicio" class="nav__brand" aria-label="Inicio">
+                <span class="nav__logo">MM</span>
+                <span class="nav__name">Michael Martínez</span>
+            </a>
+            <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span></span><span></span>
+            </button>
+            <nav class="nav__menu" id="navMenu">
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#experiencia">Experiencia</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#stack">Stack</a>
+                <a href="#contacto" class="btn btn--small">Contáctame</a>
+            </nav>
         </div>
-    </nav>
-    <!-- Navbar End -->
+    </header>
 
-    <!-- Header Start -->
-    <div class="container-fluid bg-primary d-flex align-items-center mb-5 py-5" id="home" style="min-height: 100vh;">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-5 px-5 pl-lg-0 pb-5 pb-lg-0">
-                    <img class="img-fluid w-100 rounded-circle shadow-sm" src="img/mike2.png" alt="">
+    <main id="main">
+
+        <!-- Hero -->
+        <section class="hero" id="inicio">
+            <div class="hero__glow" aria-hidden="true"></div>
+            <div class="container hero__grid">
+                <div class="hero__text reveal">
+                    <p class="eyebrow"><span class="dot"></span> Disponible para nuevos proyectos</p>
+                    <h1 class="hero__title">Michael Martínez<br><span class="gradient-text">De La Hoz</span></h1>
+                    <p class="hero__role">
+                        <span class="hero__role-static">FullStack Developer ·</span>
+                        <span class="typed" id="typed" aria-live="polite">APIs con Laravel</span><span class="caret" aria-hidden="true"></span>
+                    </p>
+                    <p class="hero__lead">
+                        Ingeniero de Sistemas con más de 8 años construyendo plataformas web:
+                        APIs REST limpias y escalables, e interfaces que la gente disfruta usar.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#proyectos" class="btn">Ver proyectos <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contacto" class="btn btn--ghost">Hablemos</a>
+                    </div>
+                    <ul class="socials" aria-label="Redes sociales">
+                        <li><a href="https://github.com/mikeOz27" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/michael-martinez-de-la-hoz" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="https://x.com/MikeDeLaOzz" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></li>
+                        <li><a href="https://www.instagram.com/michael_martinez7" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                    </ul>
                 </div>
-                <div class="col-lg-7 text-center text-lg-left">
-                    <h3 class="text-white font-weight-normal mb-3">I'm</h3>
-                    <h1 class="display-3 text-uppercase text-primary mb-2" style="-webkit-text-stroke: 2px #ffffff;">
-                        Michael Martinez</h1>
-                    <h1 class="typed-text-output d-inline font-weight-lighter text-white"></h1>
-                    <div class="typed-text d-none">FullStack Developer Senior</div>
-                    <!-- <div class="d-flex align-items-center justify-content-center justify-content-lg-start pt-5">
-                        <a href="" class="btn btn-outline-light mr-5">Download CV</a>
-                        <button type="button" class="btn-play" data-toggle="modal"
-                            data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-target="#videoModal">
-                            <span></span>
-                        </button>
-                        <h5 class="font-weight-normal text-white m-0 ml-4 d-none d-sm-block">Play Video</h5>
-                    </div> -->
+                <div class="hero__photo reveal">
+                    <div class="photo-ring">
+                        <img src="img/profile.jpg" alt="Michael Martínez De La Hoz" width="420" height="420">
+                    </div>
+                    <div class="chip chip--float chip--a"><i class="fa-brands fa-laravel"></i> Laravel</div>
+                    <div class="chip chip--float chip--b"><i class="fa-brands fa-vuejs"></i> Vue</div>
+                    <div class="chip chip--float chip--c"><i class="fa-brands fa-react"></i> React</div>
                 </div>
             </div>
-        </div>
-    </div>
-    <!-- Header End -->
 
-
-    <!-- About Start -->
-    <div class="container-fluid py-5" id="about">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">About</h1>
-                <h1 class="position-absolute text-uppercase text-primary">About Me</h1>
+            <div class="container stats reveal">
+                <div class="stat"><span class="stat__num">+8</span><span class="stat__label">años de experiencia</span></div>
+                <div class="stat"><span class="stat__num">+12</span><span class="stat__label">plataformas entregadas</span></div>
+                <div class="stat"><span class="stat__num">20+</span><span class="stat__label">tecnologías en uso</span></div>
+                <div class="stat"><span class="stat__num">5</span><span class="stat__label">empresas</span></div>
             </div>
-            <div class="row align-items-center">
-                <div class="col-lg-5 pb-4 pb-lg-0">
-                    <img class="img-fluid rounded w-100" src="img/mike.jpg" alt="">
+        </section>
+
+        <!-- Sobre mí -->
+        <section class="section" id="sobre-mi">
+            <div class="container about">
+                <div class="about__img reveal">
+                    <img src="img/mike.jpg" alt="Michael trabajando" loading="lazy">
                 </div>
-                <div class="col-lg-7">
-                    <h3 class="mb-4">Back-End Developer Especializado en Laravel</h3>
+                <div class="reveal">
+                    <p class="kicker">01 · Sobre mí</p>
+                    <h2 class="section__title">Construyo software que resuelve problemas reales</h2>
                     <p>
-                        Apasionado por la creación de soluciones eficientes y escalables, con experiencia sólida en
-                        Laravel. Me dedico a construir apis rest robustas, centradas en una arquitectura limpia y un
-                        código de calidad. Mi enfoque se basa en integrar sistemas de manera fluida, optimizando
-                        procesos y mejorando la experiencia del usuario desde la lógica del servidor. Siempre busco
-                        aprender y aplicar nuevas tecnologías para llevar los proyectos a su máximo potencial.</p>
-                    <div class="row mb-3">
-                        <div class="col-sm-6 py-2">
-                            <h6>Name: <span class="text-secondary">Michael Martinez De La Hoz</span></h6>
-                        </div>
-                        <div class="col-sm-6 py-2">
-                            <h6>Birthday: <span class="text-secondary">27 september 1987</span></h6>
-                        </div>
-                        <div class="col-sm-6 py-2">
-                            <h6>Degree: <span class="text-secondary">Senior</span></h6>
-                        </div>
-                        <div class="col-sm-6 py-2">
-                            <h6>Experience: <span class="text-secondary">8 Years</span></h6>
-                        </div>
-                        <div class="col-sm-6 py-2">
-                            <h6>Phone: <span class="text-secondary">+57 323 291-5088</span></h6>
-                        </div>
-                        <div class="col-sm-6 py-2">
-                            <h6>Email: <span class="text-secondary">ing.martinez0927@gmail.com</span></h6>
-                        </div>
-                    </div>
-                    <a href="#" class="btn btn-outline-primary mr-4">Hire Me</a>
-                    <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        Soy Ingeniero de Sistemas de la Universidad del Magdalena y desarrollador FullStack.
+                        Mi fuerte es el backend —APIs REST robustas, arquitectura limpia y código de calidad—
+                        y lo complemento con frontends modernos en Vue, React y Angular.
+                    </p>
+                    <p>
+                        He trabajado en salud digital, logística, energía, construcción y zonas francas,
+                        integrando sistemas y optimizando procesos de punta a punta. Me gusta aprender
+                        tecnologías nuevas y llevarlas a producción con criterio.
+                    </p>
+                    <ul class="facts">
+                        <li><i class="fa-solid fa-location-dot"></i> Santa Marta, Colombia</li>
+                        <li><i class="fa-solid fa-graduation-cap"></i> Ingeniería de Sistemas · UniMagdalena</li>
+                        <li><i class="fa-solid fa-code"></i> FullStack · foco en backend</li>
+                        <li><i class="fa-solid fa-language"></i> Español</li>
+                    </ul>
                 </div>
             </div>
+        </section>
+
+        <!-- Experiencia -->
+        <section class="section section--alt" id="experiencia">
+            <div class="container">
+                <div class="section__head reveal">
+                    <p class="kicker">02 · Trayectoria</p>
+                    <h2 class="section__title">Experiencia</h2>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline__item reveal">
+                        <div class="timeline__meta"><span class="badge">2025 — Actualidad</span></div>
+                        <div class="card">
+                            <h3>Desarrollador FullStack</h3>
+                            <p class="card__company">Grupo Agrovid · Colombia</p>
+                            <p>Plataforma web y móvil multi-cultivo para administrar procesos agrícolas en fincas independientes y privadas.</p>
+                            <ul class="tags"><li>Kotlin</li><li>Vue</li><li>Laravel</li></ul>
+                        </div>
+                    </li>
+                    <li class="timeline__item reveal">
+                        <div class="timeline__meta"><span class="badge">2019 — 2024</span></div>
+                        <div class="card">
+                            <h3>Programador Back-end</h3>
+                            <p class="card__company">Technisupport · Barranquilla</p>
+                            <ul class="bullets">
+                                <li>Plataforma de salud digital <strong>Zutrics</strong>.</li>
+                                <li>Plataforma de bonos <strong>Electricaribe</strong>.</li>
+                                <li>Plataforma de transporte terrestre <strong>Gocargo</strong>.</li>
+                                <li>Gestión de Zona Franca de Barranquilla <strong>EFRANCO</strong>.</li>
+                                <li>Proyectos para <strong>Laboratorios Procaps</strong>, <strong>Ultracem</strong> y <strong>Event Manager</strong>.</li>
+                            </ul>
+                            <ul class="tags"><li>Laravel</li><li>PHP</li><li>APIs REST</li><li>MySQL</li></ul>
+                        </div>
+                    </li>
+                    <li class="timeline__item reveal">
+                        <div class="timeline__meta"><span class="badge">2019</span></div>
+                        <div class="card">
+                            <h3>Programador Back-end</h3>
+                            <p class="card__company">Technisoftware · Barranquilla</p>
+                            <p>Desarrollo de software CRM.</p>
+                        </div>
+                    </li>
+                    <li class="timeline__item reveal">
+                        <div class="timeline__meta"><span class="badge">2018 — 2019</span></div>
+                        <div class="card">
+                            <h3>Programador FullStack</h3>
+                            <p class="card__company">Vive Digital Lab · Santa Marta</p>
+                            <p>Plataforma web Punto Vive Digital y plataformas para emprendimientos locales.</p>
+                        </div>
+                    </li>
+                    <li class="timeline__item reveal">
+                        <div class="timeline__meta"><span class="badge">2015 — 2016</span></div>
+                        <div class="card">
+                            <h3>Programador FullStack</h3>
+                            <p class="card__company">Código Fuente · Santa Marta</p>
+                            <p>Plataforma digital del Hackathon de la Universidad del Magdalena y tiendas de e-commerce.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section class="section" id="proyectos">
+            <div class="container">
+                <div class="section__head reveal">
+                    <p class="kicker">03 · Portafolio</p>
+                    <h2 class="section__title">Proyectos destacados</h2>
+                    <p class="section__sub">Una selección de proyectos personales con código abierto en GitHub.</p>
+                </div>
+
+                <div class="projects">
+                    <article class="project reveal">
+                        <div class="project__icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <h3>Sistema de facturación</h3>
+                        <p>CRUD de facturas con frontend en Angular consumiendo una API REST en C# .NET.</p>
+                        <ul class="tags"><li>Angular</li><li>C#</li><li>.NET</li></ul>
+                        <div class="project__links">
+                            <a href="https://github.com/mikeOz27/invoice-crud-angular" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Frontend</a>
+                            <a href="https://github.com/mikeOz27/invoice-api-cshart.net" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> API</a>
+                        </div>
+                    </article>
+                    <article class="project reveal">
+                        <div class="project__icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>Prueba técnica FullStack</h3>
+                        <p>Aplicación completa con frontend en TypeScript y backend en PHP.</p>
+                        <ul class="tags"><li>TypeScript</li><li>PHP</li><li>REST</li></ul>
+                        <div class="project__links">
+                            <a href="https://github.com/mikeOz27/prueba-fullstack-front" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Frontend</a>
+                            <a href="https://github.com/mikeOz27/prueba-fullstack-back" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Backend</a>
+                        </div>
+                    </article>
+                    <article class="project reveal">
+                        <div class="project__icon"><i class="fa-solid fa-leaf"></i></div>
+                        <h3>Spring Boot + MySQL</h3>
+                        <p>API REST con operaciones CRUD sobre MySQL usando Spring Boot.</p>
+                        <ul class="tags"><li>Java</li><li>Spring Boot</li><li>MySQL</li></ul>
+                        <div class="project__links">
+                            <a href="https://github.com/mikeOz27/spring-boot-mysql-crud" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Código</a>
+                        </div>
+                    </article>
+                    <article class="project reveal">
+                        <div class="project__icon"><i class="fa-brands fa-laravel"></i></div>
+                        <h3>Laravel CRUD</h3>
+                        <p>Aplicación CRUD con Laravel y vistas Blade.</p>
+                        <ul class="tags"><li>PHP</li><li>Laravel</li><li>Blade</li></ul>
+                        <div class="project__links">
+                            <a href="https://github.com/mikeOz27/laravel-crud" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Código</a>
+                        </div>
+                    </article>
+                    <article class="project reveal">
+                        <div class="project__icon"><i class="fa-solid fa-dragon"></i></div>
+                        <h3>Dragon Ball Desk</h3>
+                        <p>Aplicación en React que consume una API pública de personajes.</p>
+                        <ul class="tags"><li>React</li><li>TypeScript</li></ul>
+                        <div class="project__links">
+                            <a href="https://github.com/mikeOz27/dragon-ball-desk-react" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Código</a>
+                        </div>
+                    </article>
+                    <article class="project project--cta reveal">
+                        <div class="project__icon"><i class="fa-brands fa-github"></i></div>
+                        <h3>Más en GitHub</h3>
+                        <p>Pokédex, Rick &amp; Morty, gestor de tareas, Django auth y más experimentos.</p>
+                        <div class="project__links">
+                            <a href="https://github.com/mikeOz27?tab=repositories" target="_blank" rel="noopener">Ver todos los repositorios <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stack -->
+        <section class="section section--alt" id="stack">
+            <div class="container">
+                <div class="section__head reveal">
+                    <p class="kicker">04 · Herramientas</p>
+                    <h2 class="section__title">Stack tecnológico</h2>
+                </div>
+
+                <div class="stack">
+                    <div class="stack__group reveal">
+                        <h3>Backend</h3>
+                        <ul class="skills">
+                            <li><img src="img/skills/Laravel.svg" alt="" loading="lazy">Laravel</li>
+                            <li><img src="img/skills/PHP.svg" alt="" loading="lazy">PHP</li>
+                            <li><img src="img/skills/Node.js.svg" alt="" loading="lazy">Node.js</li>
+                            <li><img src="img/skills/Nest.js.svg" alt="" loading="lazy">NestJS</li>
+                            <li><img src="img/skills/Spring.svg" alt="" loading="lazy">Spring Boot</li>
+                            <li><img src="img/skills/Python.svg" alt="" loading="lazy">Python</li>
+                        </ul>
+                    </div>
+                    <div class="stack__group reveal">
+                        <h3>Frontend</h3>
+                        <ul class="skills">
+                            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="" loading="lazy">Vue</li>
+                            <li><img src="img/skills/React.svg" alt="" loading="lazy">React</li>
+                            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="" loading="lazy">Angular</li>
+                            <li><img src="img/skills/TypeScript.svg" alt="" loading="lazy">TypeScript</li>
+                            <li><img src="img/skills/JavaScript.svg" alt="" loading="lazy">JavaScript</li>
+                            <li><img src="img/skills/Astro.svg" alt="" loading="lazy">Astro</li>
+                            <li><img src="img/skills/HTML5.svg" alt="" loading="lazy">HTML5</li>
+                            <li><img src="img/skills/CSS3.svg" alt="" loading="lazy">CSS3</li>
+                        </ul>
+                    </div>
+                    <div class="stack__group reveal">
+                        <h3>Bases de datos</h3>
+                        <ul class="skills">
+                            <li><img src="img/skills/MySQL.svg" alt="" loading="lazy">MySQL</li>
+                            <li><img src="img/skills/PostgresSQL.svg" alt="" loading="lazy">PostgreSQL</li>
+                            <li><img src="img/skills/MongoDB.svg" alt="" loading="lazy">MongoDB</li>
+                        </ul>
+                    </div>
+                    <div class="stack__group reveal">
+                        <h3>DevOps y herramientas</h3>
+                        <ul class="skills">
+                            <li><img src="img/platforms/Docker.svg" alt="" loading="lazy">Docker</li>
+                            <li><img src="img/platforms/AWS.svg" alt="" loading="lazy">AWS</li>
+                            <li><img src="img/skills/Git.svg" alt="" loading="lazy">Git</li>
+                            <li><img src="img/platforms/GitHub.svg" alt="" loading="lazy">GitHub</li>
+                            <li><img src="img/platforms/BitBucket.svg" alt="" loading="lazy">Bitbucket</li>
+                            <li><img src="img/platforms/Jira.svg" alt="" loading="lazy">Jira</li>
+                            <li><img src="img/platforms/Postman.svg" alt="" loading="lazy">Postman</li>
+                            <li><img src="img/platforms/Swagger.svg" alt="" loading="lazy">Swagger</li>
+                            <li><img src="img/platforms/Slack.svg" alt="" loading="lazy">Slack</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section class="section" id="contacto">
+            <div class="container">
+                <div class="contact reveal">
+                    <p class="kicker">05 · Contacto</p>
+                    <h2 class="contact__title">¿Tienes un proyecto en mente?</h2>
+                    <p class="contact__text">Estoy abierto a nuevas oportunidades y colaboraciones. Escríbeme y te respondo pronto.</p>
+                    <div class="hero__actions hero__actions--center">
+                        <a href="mailto:ing.martinez0927@gmail.com" class="btn"><i class="fa-regular fa-envelope"></i> ing.martinez0927@gmail.com</a>
+                        <button type="button" class="btn btn--ghost" id="copyEmail" data-email="ing.martinez0927@gmail.com"><i class="fa-regular fa-copy"></i> <span>Copiar correo</span></button>
+                    </div>
+                    <ul class="socials socials--center" aria-label="Redes sociales">
+                        <li><a href="https://github.com/mikeOz27" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/michael-martinez-de-la-hoz" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="https://x.com/MikeDeLaOzz" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></li>
+                        <li><a href="https://www.instagram.com/michael_martinez7" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.facebook.com/mike.martinez.delahoz" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© <span id="year">2026</span> Michael Martínez De La Hoz</p>
+            <a href="#inicio" class="footer__top" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></a>
         </div>
-    </div>
-    <!-- About End -->
+    </footer>
 
-
-    <!-- Qualification Start -->
-    <div class="container-fluid py-5" id="qualification">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Quality</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Education & Expericence</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-lg-6" style="margin-top: 12px;">
-                    <h3 class="mb-4">My Education</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2">
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute"
-                                style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Bachelor</h5>
-                            <p class="mb-2">
-                                <u>Fundación - Magdalena</u> | <small>2003</small>
-                            </p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute"
-                                style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Systems Engineer</h5>
-                            <p class="mb-2">
-                                <u>Universidad del Magdalena</u> | <small>2009 - 2019</small>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h3 class="mb-4">My Expericence</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2">
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute"
-                                style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Programador Full Stack</h5>
-                            <p class="mb-2"><strong>Codigo Fuente</strong> | <small>2015 - 2016</small></p>
-                            <p>
-                                <b>Principales proyectos:</b> <br>
-                                - Plataforma digital Hackton Universidad del Magdalena. <br>
-                                - Creación de plataformas web de Ecommerce.<br>
-                                <u>Santa Marta, Colombia</u>
-                            </p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute"
-                                style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Programador Full Stack</h5>
-                            <p class="mb-2"><strong>Vive Digital Lab.</strong> | <small>2018 - 2019</small></p>
-                            <p>
-                                <b>Principales proyectos:</b> <br>
-                                - Desarrollador Plataforma web Punto Vive Digital.<br>
-                                - Desarrollo de Plataformas web de emprendimientos.<br>
-                                <u>Santa Marta, Colombia</u>
-                            </p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute"
-                                style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Programador Back-end</h5>
-                            <p class="mb-2"><strong>Technisoftware</strong> | <small>2019-02 - 2019-04</small></p>
-                            <p>
-                                <b>Principales proyectos:</b> <br>
-                                - Desarrollo software CMR.<br>
-                                <u>Barranquilla, Colombia</u>
-                            </p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute"
-                                style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Programador Back-end</h5>
-                            <p class="mb-2"><strong>Technisupport</strong> | <small>2019 - 2024</small></p>
-                            <p>
-                                <b>Principales proyectos:</b> <br>
-                                - Plataforma de salud digital, Zutrics.<br>
-                                - Plataforma de bonos Electricaribe.<br>
-                                - Plataforma Event Manager.
-                                - Laboratorios Procaps. <br>
-                                - Plataforma de transporte terrestre Gocargo.<br>
-                                - Plataforma web sector construcción Ultracem.<br>
-                                - Plataforma de gestión Zona Franca de Barranquilla EFRANCO.
-                                <u>Barranquilla, Colombia</u>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Qualification End -->
-
-
-    <!-- Skill Start -->
-    <div class="container-fluid py-5" id="skill">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Skills</h1>
-                <h1 class="position-absolute text-uppercase text-primary">My Skills</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/Laravel.svg" alt="Laravel" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/PHP.svg" alt="PHP" height="100px" width="100px">
-                    </div>
-                </div>
-                
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/HTML5.svg" alt="HTML5" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/CSS3.svg" alt="CSS3" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/JavaScript.svg" alt="JavaScript" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/Astro.svg" alt="Astro" height="100px" width="100px">
-                    </div>
-                </div>
-                
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/React.svg" alt="React" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/TypeScript.svg" alt="TypeScript" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/Node.js.svg" alt="Node.js" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/Nest.js.svg" alt="Nest.js" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/Spring.svg" alt="SpringBoot" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/MongoDB.svg" alt="MongoDB" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/MySQL.svg" alt="MySQL" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/PostgresSQL.svg" alt="PostgresSQL" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/skills/Git.svg" alt="Git" height="100px" width="100px">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Skill End -->
-
-
-    <!-- Platforms Start -->
-    <div class="container-fluid py-5" id="platforms">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">PM</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Platform Management</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/platforms/Docker.svg" alt="Docker" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/platforms/GitHub.svg" alt="GitHub" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/platforms/Jira.svg" alt="Jira" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/platforms/Slack.svg" alt="Slack" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/platforms/Postman.svg" alt="Postman" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/platforms/Swagger.svg" alt="Swagger" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/platforms/AWS.svg" alt="AWS" height="100px" width="100px">
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="skill mb-4 text-center">
-                        <img src="img/platforms/BitBucket.svg" alt="BitBucket" height="100px" width="100px">
-                    </div>
-                </div>
-            </div>
-        </div>  
-    </div>
-    <!-- platforms End -->
-
-    <!-- Footer Start -->
-    <div class="container-fluid bg-primary text-white mt-5 py-5 px-sm-3 px-md-5">
-        <div class="container text-center py-5">
-            <div class="d-flex justify-content-center mb-4">
-               
-                <a class="btn btn-light btn-social mr-2" href="https://github.com/mikeOz27" target="_blank" title="GitHub"><i class="fab fa-github"></i>
-                </a>
-                <a class="btn btn-light btn-social mr-2" href="https://x.com/MichaelMartiinz" target="_blank"
-                    title="X"><i class="fab fa-twitter"></i>
-                </a>
-                <a class="btn btn-light btn-social mr-2" href="https://www.facebook.com/mike.martinez.delahoz"
-                    target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i>
-                </a>
-                <a class="btn btn-light btn-social mr-2" href="https://www.linkedin.com/in/michael-martinez-de-la-hoz"
-                    target="_blank" title="Linkedin"><i class="fab fa-linkedin-in"></i>
-                </a>
-               
-                <a class="btn btn-light btn-social" href="https://www.instagram.com/michael_martinez7" target="_blank"
-                    title="Instagram"><i class="fab fa-instagram"></i>
-                </a>
-
-               
-            </div>
-            <!-- <div class="d-flex justify-content-center mb-3">
-                <a class="text-white" href="#">Privacy</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">Terms</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">FAQs</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">Help</a>
-            </div> -->
-            <p class="m-0">&copy;All Rights Reserved. Designed by <a class="text-white font-weight-bold"
-                    href="https://htmlcodex.com">HTML Codex</a>.
-                <span id="year"></span>
-            </p>
-
-        </div>
-    </div>
-    <!-- Footer End -->
-
-    <!-- Scroll to Bottom -->
-    <i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i>
-
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-outline-dark px-0 back-to-top"><i class="fa fa-angle-double-up"></i></a>
-
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/typed/typed.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
-
-    <script>
-        document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
+    <script src="js/app.js" defer></script>
 </body>
 
 </html>
